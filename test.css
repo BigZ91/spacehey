@@ -1,4 +1,9 @@
+body {
+    border: 15px solid red !important;
+}
+
 .profile h1 {
-    color: #ff0000 !important;
-    text-shadow: 0 0 15px red !important;
+    color: red !important;
+    font-size: 60px !important;
+    background: yellow !important;
 }
