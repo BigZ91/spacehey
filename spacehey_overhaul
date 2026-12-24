@@ -1,0 +1,1921 @@
+<div style="font-family:Verdana,Arial,sans-serif;&#10;font-size:13px;line-height:1.8;color:#dcecff;">
+
+Just a <b style="color:#80caff;">midwestern dude</b> in my 30's who likes to be inside as much as the outdoors unless it's hotter than hell.
+
+<br/><br/>
+
+<span style="color:#bde8ff;font-weight:bold;font-style:italic;">
+♫ Music on the backroads is still the best regardless of genre.
+</span>
+
+<br/><br/>
+
+<div style="border-top:1px dashed #2878bc;margin:8px 0 12px;"></div>
+
+<span style="color:#80caff;font-size:12px;">
+» The page has a few <b>easter eggs</b>, look around and have fun. ;]
+</span>
+
+<br/><br/>
+
+<span style="color:#bde8ff;font-size:14px;font-weight:bold;">
+Thanks for stopping by!
+</span>
+
+<br/>
+
+<span style="color:#55baff;font-size:10px;letter-spacing:3px;">
+★ ☆ ★ ☆ ★
+</span>
+
+</div>
+<!-- Index-Me -->
+<!-- WINDOWS 95 LANDING SCREEN -->
+
+<div id="boot-screen">
+  <div class="desktop-icons">
+    <div>🖥️<br/>My Computer</div>
+    <div>🌐<br/>Internet Explorer</div>
+    <div>📁<br/>My Documents</div>
+    <div>🗑️<br/>Recycle Bin</div>
+  </div>
+
+  <div class="boot-window">
+    <div class="boot-title">
+      Microsoft Windows 95
+      <span class="window-close">×</span>
+    </div>
+
+    <div class="boot-content">
+      <div class="windows-logo">⊞</div>
+
+      <h1>Microsoft Windows 95</h1>
+
+      <p>Welcome to the Internet.</p>
+
+      <p>You are about to enter my personal corner of cyberspace.</p>
+
+      <p class="boot-status">
+        ● CONNECTION ESTABLISHED
+      </p>
+
+      <a href="#boot-screen" id="boot-start">
+        ▶ START
+      </a>
+
+      <p class="boot-small">
+        Best viewed on a desktop computer.<br/>
+        800 × 600 resolution recommended.
+      </p>
+    </div>
+  </div>
+
+  <div class="boot-taskbar">
+    <span class="taskbar-start">⊞ Start</span>
+    <span class="taskbar-program">Welcome to Windows</span>
+    <span class="taskbar-clock">🌐 Online</span>
+  </div>
+
+</div>
+
+<!-- PROFILE CONTENT -->
+
+<div class="internet-welcome">
+  WELCOME TO MY CORNER OF CYBERSPACE
+  <br/>
+  <span class="connection-status">
+    ● CONNECTION ESTABLISHED
+  </span>
+</div>
+
+<!-- CHROME DINOSAUR BANNER -->
+
+<div class="dino-banner">
+  <img src="https://media1.tenor.com/m/CFyGnTjUqw4AAAAC/dinosaur.gif" alt="Running Dinosaur"/>
+</div>
+
+<style>
+.dino-banner {
+  width: 100%;
+  height: 65px !important;
+  margin: 5px 0 10px;
+  background: rgba(5, 12, 28, .30);
+  border-bottom: 1px solid #2878bc;
+  box-sizing: border-box;
+  overflow: hidden !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dino-banner img {
+  display: block !important;
+  position: static !important;
+  height: 60px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  animation: none !important;
+}
+</style>
+
+<div class="internet-dashboard">
+
+  <div class="internet-explorer">
+    <div class="media-title">
+      🌐 Internet Explorer
+    </div>
+
+    <div class="explorer-content">
+
+      <h3>Welcome, Internet Traveler.</h3>
+
+      <p>A little corner of the internet stuck in 2006.</p>
+
+      <hr/>
+
+      <p class="system-status">
+        ● STATUS: ONLINE
+      </p>
+
+      <p>CONNECTION: 56K MODEM</p>
+      <p>SYSTEM: WINDOWS 95</p>
+
+      <hr/>
+
+      <div class="retro-badges">
+        <span>🌐 IE 6.0</span>
+        <span>HTML POWERED</span>
+        <span>🚧 UNDER CONSTRUCTION</span>
+      </div>
+
+      <!-- PERMANENT SYSTEM DIAGNOSTICS -->
+      <div class="ie-diagnostics">
+        <div class="ie-diag-title">▣ SYSTEM DIAGNOSTICS</div>
+        <div>CPU: Intel Pentium II</div>
+        <div>RAM: 64 MB</div>
+        <div>OS: Microsoft Windows 95</div>
+        <div>MODEM: 56 Kbps</div>
+        <div class="ie-integrity">SYSTEM INTEGRITY: 100%</div>
+        <div class="ie-warning">⚠ Opening multiple music files may cause unexpected system behavior.</div>
+      </div>
+
+      <!-- HIDDEN INTERNET RABBIT HOLE -->
+      <div class="ie-reveal-anchor">
+        <div class="ie-secret-log">
+          <div class="ie-secret-stage ie-stage-one">
+            <div class="ie-secret-title">⚠ WARNING: MEMORY OVERLOAD</div>
+            <p>Insufficient RAM. Attempting emergency download...</p>
+            <div class="ie-ram-meter"><span></span></div>
+            <p>Downloading more RAM... 69%</p>
+            Estimated time remaining: 37 years.
+          </div>
+          <div class="ie-secret-stage ie-stage-two">
+            <div class="ie-error-window">
+              <div class="ie-error-title">LimeWire.exe — Not Responding ×</div>
+              <div class="ie-error-body">⚠ You have downloaded:<br/><b>Definitely_Not_A_Virus.mp3.exe</b><br/>Your computer is now a toaster.<br/>
+              <details class="lw69">
+<summary class="lw69-trigger"><span class="lw69-start">OK</span><span class="lw69-stop">UNINSTALL THE INTERNET</span></summary>
+<div class="lw69-screen">
+<div class="lw69-window lw69-download"><div class="lw69-title">File Download — LimeWire PRO</div><div class="lw69-body"><b>Definitely_Not_A_Virus.mp3.exe</b><div class="lw69-meter"><span></span></div><span class="lw69-wait">Downloading...</span><span class="lw69-done">INSTALLATION COMPLETE!</span></div></div>
+<div class="lw69-window lw69-p1 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p2 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p3 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p4 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p5 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p6 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p7 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p8 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p9 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p10 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p11 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p12 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p13 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p14 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p15 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p16 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p17 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p18 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p19 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p20 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p21 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p22 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p23 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p24 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p25 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p26 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p27 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p28 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p29 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p30 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p31 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p32 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p33 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p34 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p35 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p36 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p37 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p38 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p39 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p40 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p41 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p42 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p43 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p44 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p45 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p46 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p47 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p48 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p49 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p50 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p51 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p52 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p53 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p54 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p55 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p56 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p57 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p58 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-p59 lw69-theme8"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>Fatal exception</b><br/>The internet was a mistake.<div class="lw69-button">OK</div></div></div>
+<div class="lw69-window lw69-p60 lw69-theme9"><div class="lw69-title">Windows Update ×</div><div class="lw69-body"><b>Installing update 1 of 420</b><br/>Estimated time: 37 years.<div class="lw69-button">CANCEL?</div></div></div>
+<div class="lw69-window lw69-p61 lw69-theme0"><div class="lw69-title">Windows Security Alert ×</div><div class="lw69-body"><b>⚠ VIRUS DETECTED</b><br/>Your computer is in danger!<div class="lw69-button">PANIC NOW</div></div></div>
+<div class="lw69-window lw69-p62 lw69-theme1"><div class="lw69-title">Congratulations!!! ×</div><div class="lw69-body"><b>FREE iPod!</b><br/>You are visitor number 1,000,000.<div class="lw69-button">CLAIM NOW</div></div></div>
+<div class="lw69-window lw69-p63 lw69-theme2"><div class="lw69-title">Internet Explorer ×</div><div class="lw69-body"><b>HOT SINGLES</b><br/>In your area!<div class="lw69-button">CLICK HERE</div></div></div>
+<div class="lw69-window lw69-p64 lw69-theme3"><div class="lw69-title">System Performance ×</div><div class="lw69-body"><b>DOWNLOAD MORE RAM</b><br/>Make your PC 300% faster!<div class="lw69-button">DOWNLOAD FREE</div></div></div>
+<div class="lw69-window lw69-p65 lw69-theme4"><div class="lw69-title">LimeWire PRO ×</div><div class="lw69-body"><b>Download failed</b><br/>Definitely_Not_A_Virus.mp3.exe<div class="lw69-button">TRY AGAIN</div></div></div>
+<div class="lw69-window lw69-p66 lw69-theme5"><div class="lw69-title">Free Ringtones ×</div><div class="lw69-body"><b>GET THE HOTTEST HITS</b><br/>For your flip phone!<div class="lw69-button">GET RINGTONES</div></div></div>
+<div class="lw69-window lw69-p67 lw69-theme6"><div class="lw69-title">Windows Activation ×</div><div class="lw69-body"><b>Activate Windows</b><br/>Your trial expired in 1998.<div class="lw69-button">REMIND ME NEVER</div></div></div>
+<div class="lw69-window lw69-p68 lw69-theme7"><div class="lw69-title">BonziBuddy ×</div><div class="lw69-body"><b>Hello, Internet Friend!</b><br/>I live here now.<div class="lw69-button">OH NO</div></div></div>
+<div class="lw69-window lw69-final"><div class="lw69-title">Windows Security Center</div><div class="lw69-body"><div class="lw69-skull">☠</div><b>SYSTEM COMPROMISED</b><br/>69 threats detected.<br/>420 unwanted programs installed.<br/>Your computer is now a toaster.<br/><small>Thank you for using LimeWire PRO.</small></div></div>
+</div></details></div>
+            </div>
+          </div>
+          <div class="ie-secret-stage ie-stage-three">
+            <div class="ie-secret-title">⛔ UNAUTHORIZED CONNECTION</div>
+            <p>Incoming transmission: FBI.exe</p>
+            <div class="ie-terminal">&gt; TRACKING IP ADDRESS...<br/>&gt; LOCATION: THE INTERNET<br/>&gt; SUSPECT: STILL USING MYSPACE<br/>&gt; STATUS: EXTREMELY SUSPICIOUS</div>
+          </div>
+          <div class="ie-secret-stage ie-stage-four">
+            <div class="ie-bsod">Windows<br/><br/>A fatal exception has occurred.<br/>The Internet was a mistake.<br/><br/><b>ALL YOUR BASE ARE<br/>BELONG TO US.</b><br/><br/>Press any key to pretend to continue.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- WINDOWS MEDIA PLAYER - PLAYLIST LIBRARY -->
+<div class="media-player">
+  <div class="media-title">▣ Windows Media Player</div>
+  <div class="music-heading">▶ SELECT YOUR SOUNDTRACK</div>
+  <div class="wmp-library">
+    <details open="">
+      <summary>Emo</summary>
+      <iframe src="https://open.spotify.com/embed/playlist/2qMZW9VOC8chg4uDx3vSf3" title="Emo Spotify playlist" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </details>
+    <details>
+      <summary>EDM</summary>
+      <iframe src="https://open.spotify.com/embed/playlist/7uMtlAoZ82WCBNlHtNH35l" title="EDM Spotify playlist" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </details>
+    <details>
+      <summary>Metal</summary>
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1EQpgT26jgbgRI" title="Metal Spotify playlist" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </details>
+    <details>
+      <summary>Rap</summary>
+      <iframe src="https://open.spotify.com/embed/playlist/5ZAezl4oVPrVEh1VyjjI5m" title="Rap Spotify playlist" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </details>
+    <details>
+      <summary>2K Pop</summary>
+      <iframe src="https://open.spotify.com/embed/playlist/4FpLi1hTzcKxdVTs4wzJLK" title="2K Pop Spotify playlist" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </details>
+  </div>
+  <div class="wmp-status"><span>● ONLINE</span><span>5 PLAYLISTS AVAILABLE</span></div>
+</div>
+</div><!-- END INTERNET DASHBOARD -->
+
+<style>
+.wmp-library { width: 100%; box-sizing: border-box; padding: 0 6px 6px; }
+.wmp-library details { margin: 3px 0; min-width: 0; }
+.wmp-library summary {
+  background: #c0c0c0;
+  color: #000 !important;
+  font: bold 11px Tahoma, Arial, sans-serif;
+  padding: 5px 8px;
+  border: 2px outset #eee;
+  cursor: pointer;
+}
+.wmp-library summary:hover { background: #bde8ff; }
+.wmp-library details[open] > summary {
+  background: #000080;
+  color: #fff !important;
+  border: 2px inset #c0c0c0;
+}
+.wmp-library iframe { display: block; width: 100% !important; height: 152px !important; border: none !important; }
+.wmp-status { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px; padding: 7px; border-top: 1px solid #2878bc; color: #55baff; font: 10px "Courier New", monospace; }
+.wmp-status span:first-child { color: #00ff99; text-shadow: 0 0 6px #00ff99; }
+</style>
+
+<!-- ENTRANCE MUSIC -->
+<div class="retro-radio">
+  <div class="media-title">♫ INTERNET RADIO — NOW PLAYING</div>
+  <div class="radio-content">
+    <div class="radio-mascot">
+      <img src="https://media1.tenor.com/m/zbfbHLr9ty0AAAAd/fluorite-arknights.gif" alt="Powered by Monster Energy"/>
+    </div>
+    <div class="radio-video">
+     <iframe width="100%" height="225" src="https://www.youtube.com/embed/r1dquH_KOQc?list=PLiLcaAagMnGln-uHand_EjBhUM45Kd42j&autoplay=1&controls=1&playsinline=1&loop=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen="">
+</iframe>
+    </div>
+  </div>
+  <div class="radio-status"><span>● INTERNET RADIO</span><span>POWERED BY MONSTER</span></div>
+</div>
+
+<div class="internet-footer">
+  BEST VIEWED ON A COMPUTER • © 1995–2007 CYBERSPACE
+</div>
+
+<style>
+
+/* =========================
+   MAIN PROFILE THEME
+   ========================= */
+
+body {
+  background-color: #050810 !important;
+  background-image:
+    linear-gradient(rgba(40,100,180,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(40,100,180,.09) 1px, transparent 1px);
+  background-size: 30px 30px;
+  color: #dcecff !important;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+main {
+  background: linear-gradient(rgba(0,5,20,.15), rgba(0,5,20,.15)), url("https://likeapic.com/files/3031/full-moon-shining-over-serene-mountain-lake_preview_1x.avif") center center / cover no-repeat fixed !important;
+  background-color: #080c14 !important;
+  color: #dcecff !important;
+  border: 2px solid #2878bc;
+  box-shadow: 0 0 25px #004c8055;
+}
+
+main:before {
+  content: "W E L C O M E <-> T O <-> C Y B E R S P A C E";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100px;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, rgba(0,0,32,.65), rgba(0,59,112,.35), rgba(0,0,32,.65));
+  border: 1px solid #55baff;
+  color: #bde8ff;
+  font-family: "Courier New", monospace;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 0 0 12px #55baff;
+}
+
+/* NAVIGATION */
+
+nav .top {
+  background: #000080 !important;
+  color: white !important;
+}
+
+nav .links {
+  background: #102c50 !important;
+  border-bottom: 2px solid #55baff;
+}
+
+nav a {
+  color: #ffffff !important;
+}
+
+/* PROFILE PANELS */
+
+.profile,
+.blurbs,
+.friends,
+.contact,
+.table-section,
+.url-info,
+.profile-info,
+.blog-preview,
+.mood {
+  background: rgba(5,12,28,.40) !important;
+  color: #dcecff !important;
+}
+
+.profile .contact,
+.profile .table-section,
+.profile .url-info,
+.profile .profile-info,
+.profile .friends,
+.profile .blurbs {
+  border: 1px solid #2878bc !important;
+}
+
+/* Allow the lake through the outer profile wrapper */
+main .profile, main .profile .col, main .profile .inner,
+main .profile .blurbs .section, main .details-table, main .comments-table {
+  background: transparent !important;
+}
+
+/* WINDOWS STYLE HEADERS */
+
+.profile .contact .heading,
+.profile .table-section .heading,
+.profile .friends .heading,
+.profile .blurbs .heading {
+  background: linear-gradient(90deg, rgba(0,0,128,.80), rgba(24,120,189,.65)) !important;
+  color: white !important;
+  border-bottom: 1px solid #55baff;
+  font-family: Tahoma, Verdana, sans-serif;
+  padding: 5px !important;
+}
+
+.profile .blurbs .section h4 {
+  color: #55baff !important;
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+}
+
+/* INTERESTS TABLE */
+
+.details-table td {
+  background: rgba(5,15,35,.35) !important;
+  color: #dcecff !important;
+  border: 1px solid #183c60;
+}
+
+.details-table td:first-child {
+  background: rgba(9,44,80,.55) !important;
+  color: #80caff !important;
+}
+
+/* LINKS */
+
+a {
+  color: #55baff !important;
+}
+
+a:hover {
+  color: #ffffff !important;
+  text-shadow: 0 0 8px #55baff;
+}
+
+/* PROFILE PICTURE */
+
+.profile .profile-pic {
+  width: 200px !important;
+  max-width: 100% !important;
+}
+
+.profile .profile-pic img {
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  box-sizing: border-box;
+  border: 2px solid #55baff;
+  box-shadow: 0 0 15px #168fff88;
+}
+
+.profile h1 {
+  color: #80caff;
+  text-shadow: 0 0 10px #168fff;
+  font-family: "Courier New", monospace;
+}
+
+/* COMMENTS */
+
+.comments-table td {
+  background: rgba(5,15,35,.40) !important;
+  color: #dcecff !important;
+  border: 1px solid #234b70;
+}
+
+.comments-table td:first-child {
+  background: rgba(16,44,80,.55) !important;
+}
+
+/* FOOTER */
+
+footer {
+  background: #080c14 !important;
+  color: #55baff !important;
+  border-top: 1px solid #2878bc;
+}
+
+/* =========================
+   INTERNET WELCOME MESSAGE
+   ========================= */
+
+.internet-welcome {
+  text-align: center;
+  padding: 20px 10px;
+  color: #55baff;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 0 0 8px #168fff;
+  border: 1px dashed #2878bc;
+  margin-bottom: 20px;
+}
+
+.connection-status {
+  color: #00ff99;
+  text-shadow: 0 0 8px #00ff99;
+  animation: connection-blink 2s infinite;
+}
+
+@keyframes connection-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .4; }
+}
+
+/* =========================
+   WINDOWS MEDIA PLAYER
+   ========================= */
+
+.media-player {
+  background: rgba(5,12,28,.40);
+  border: 2px solid #2878bc;
+  float: right;
+  margin: 0 0 15px 15px;
+  width: 400px;
+  max-width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 0 15px #0055aa44;
+}
+
+.internet-footer {
+  clear: both;
+}
+
+@media (max-width: 600px) {
+  .media-player {
+    float: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto;
+  }
+}
+.media-title {
+  background: linear-gradient(90deg, rgba(0,0,128,.80), rgba(24,120,189,.65));
+  color: white;
+  padding: 7px;
+  font-family: Tahoma, sans-serif;
+  font-weight: bold;
+}
+
+.music-heading {
+  color: #55baff;
+  font-size: 18px;
+  font-weight: 900;
+  text-align: center;
+  padding: 15px 5px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #168fff;
+}
+
+.internet-footer {
+  color: #55baff;
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 11px;
+  padding: 15px;
+}
+
+/* =========================
+   WINDOWS 95 LANDING SCREEN
+   ========================= */
+
+#boot-screen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #008080;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Tahoma, Arial, sans-serif;
+  color: black;
+  transition: opacity .5s, visibility .5s;
+}
+
+#boot-screen:target {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* DESKTOP ICONS */
+
+.desktop-icons {
+  position: absolute;
+  top: 25px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: white;
+  text-align: center;
+  width: 100px;
+}
+
+.desktop-icons div {
+  font-size: 13px;
+  line-height: 1.4;
+  text-shadow: 1px 1px black;
+  cursor: default;
+}
+
+.desktop-icons div::first-line {
+  font-size: 48px;
+  line-height: 1.3;
+}
+
+/* WINDOWS DIALOG BOX */
+
+.boot-window {
+  background: #c0c0c0;
+  width: 450px;
+  max-width: 85vw;
+  border-top: 3px solid white;
+  border-left: 3px solid white;
+  border-right: 3px solid #404040;
+  border-bottom: 3px solid #404040;
+  box-shadow: 4px 4px 0 #00000055;
+  z-index: 2;
+}
+
+.boot-title {
+  background: #000080;
+  color: white;
+  font-weight: bold;
+  padding: 6px 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.window-close {
+  float: right;
+  background: #c0c0c0;
+  color: black;
+  border: 1px outset white;
+  width: 16px;
+  text-align: center;
+  line-height: 15px;
+}
+
+.boot-content {
+  padding: 25px 20px;
+  text-align: center;
+  color: black;
+}
+
+.windows-logo {
+  font-size: 75px;
+  line-height: 1;
+  color: #000080;
+  text-shadow: 3px 3px #808080;
+}
+
+.boot-content h1 {
+  color: black !important;
+  font-family: Arial, sans-serif;
+  font-size: 26px;
+  text-shadow: none !important;
+}
+
+.boot-content p {
+  color: black;
+  font-size: 13px;
+}
+
+.boot-content .boot-status {
+  color: #006600;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#boot-start {
+  display: inline-block;
+  background: #c0c0c0;
+  color: black !important;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 45px;
+  border-top: 3px solid white;
+  border-left: 3px solid white;
+  border-right: 3px solid #404040;
+  border-bottom: 3px solid #404040;
+}
+
+#boot-start:hover {
+  background: #d4d4d4;
+  text-shadow: none;
+}
+
+#boot-start:active {
+  border: 3px inset #c0c0c0;
+}
+
+.boot-content .boot-small {
+  color: #555;
+  font-size: 10px;
+  margin-top: 20px;
+}
+
+/* WINDOWS TASKBAR */
+
+.boot-taskbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #c0c0c0;
+  border-top: 3px solid white;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 5px;
+  box-sizing: border-box;
+  color: black;
+  font-size: 12px;
+}
+
+.taskbar-start {
+  font-weight: bold;
+  font-size: 15px;
+  padding: 5px 12px;
+  border: 2px outset white;
+}
+
+.taskbar-program {
+  border: 2px inset white;
+  padding: 5px 15px;
+  font-weight: bold;
+}
+
+.taskbar-clock {
+  margin-left: auto;
+  border: 2px inset white;
+  padding: 5px 10px;
+}
+
+/* MOBILE ADJUSTMENTS */
+
+@media (max-width: 600px) {
+  .desktop-icons {
+    display: none;
+  }
+
+  .boot-content h1 {
+    font-size: 22px;
+  }
+
+  main:before {
+    font-size: 15px;
+  }
+
+  .taskbar-program {
+    font-size: 10px;
+    padding: 5px;
+  }
+}
+
+/* WIDER SPACEHEY PROFILE */
+
+.container {
+  width: 95% !important;
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+}
+
+main {
+  width: 100% !important;
+  box-sizing: border-box;
+}
+/* CLEAN INTERNET DASHBOARD */
+
+.internet-welcome {
+  padding: 12px 8px;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.internet-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 15px;
+  align-items: start;
+}
+
+.media-player {
+  float: none;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+}
+
+.media-player iframe {
+  display: block;
+  width: 100%;
+  height: 152px !important;
+  border: none;
+}
+
+.music-heading {
+  font-size: 14px;
+  padding: 10px 5px;
+  letter-spacing: 0;
+}
+
+.internet-explorer {
+  background: rgba(5,12,28,.40);
+  border: 2px solid #2878bc;
+  box-shadow: 0 0 15px #0055aa44;
+  min-width: 0;
+}
+
+.explorer-content {
+  padding: 12px;
+  font-family: "Courier New", monospace;
+  color: #80caff;
+  font-size: 12px;
+}
+
+.explorer-content h3 {
+  color: #55baff;
+  margin-top: 0;
+}
+
+.explorer-content hr {
+  border: 0;
+  border-top: 1px solid #2878bc;
+}
+
+.system-status {
+  color: #00ff99;
+  font-weight: bold;
+}
+
+.retro-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.retro-badges span {
+  background: #000080;
+  border: 1px solid #55baff;
+  padding: 4px 6px;
+  color: white;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.internet-footer {
+  border-top: 1px solid #2878bc;
+  margin-top: 15px;
+  padding: 10px 5px;
+  font-size: 10px;
+}
+
+@media (max-width: 800px) {
+  .internet-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .media-player {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+/* INTEGRATED INTERNET RADIO */
+.retro-radio {
+  width: 100%;
+  margin: 15px 0 0;
+  background: rgba(5,12,28,.40);
+  border: 2px solid #2878bc;
+  box-sizing: border-box;
+  box-shadow: 0 0 15px #0055aa44;
+}
+.radio-content {
+  display: flex !important;
+  align-items: stretch;
+  gap: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+.radio-mascot {
+  flex: 0 0 169px;
+  min-width: 0;
+  background: #080d15;
+}
+.radio-mascot img {
+  display: block;
+  width: 100% !important;
+  height: 225px !important;
+  object-fit: contain;
+  border: none !important;
+}
+.radio-video {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #000;
+}
+.radio-video iframe {
+  display: block;
+  width: 100% !important;
+  height: 225px !important;
+  border: none !important;
+}
+.radio-status {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 10px;
+  border-top: 1px solid #2878bc;
+  color: #55baff;
+  font: 10px "Courier New", monospace;
+}
+.radio-status span:first-child { color: #00ff99; }
+@media (max-width: 600px) {
+  .radio-content { flex-direction: column; }
+  .radio-mascot { flex: none; }
+  .radio-mascot img { height: 180px !important; }
+  .radio-video { flex: none; width: 100%; }
+}
+
+</style>
+
+<!-- =================================
+     THE INTERNET WAS A MISTAKE
+     RETRO SIDEBARS
+================================== -->
+
+<!-- LEFT SIDE ADVERTISEMENTS -->
+
+<div class="retro-ads">
+
+  <div class="retro-ad ipod-ad">
+    <div class="ad-small">★ CONGRATULATIONS! ★</div>
+    YOU WON A
+    <div class="ipod-big">FREE iPod!</div>
+    <div class="ipod-icon">🎵</div>
+    YOU ARE OUR 1,000,000th VISITOR!
+    <div class="claim-button">CLAIM NOW!!!</div>
+    <div class="ad-small">LIMITED TIME OFFER!</div>
+  </div>
+
+  <div class="retro-ad virus-ad">
+    <div class="virus-title">
+      Windows Security Alert ×
+    </div>
+    <div class="virus-content">
+      ⚠️ WARNING!
+      <h2>69 VIRUSES DETECTED</h2>
+      Your computer is at risk!
+      <div class="fake-button">FIX NOW</div>
+    </div>
+  </div>
+
+  <div class="retro-ad ram-ad">
+    DOWNLOAD
+    <h1>MORE RAM!</h1>
+    Make your PC 300% faster!
+    <div class="ad-progress">
+      <span></span>
+    </div>
+    <div class="ram-button">DOWNLOAD FREE</div>
+  </div>
+
+  <div class="retro-ad singles-ad">
+    <div class="ad-hearts">♥ ♥ ♥</div>
+    HOT SINGLES
+    <h2>IN YOUR AREA!</h2>
+    They want to meet YOU!
+    <div class="singles-button">CLICK HERE</div>
+  </div>
+
+  <div class="retro-ad monkey-ad">
+    PUNCH THE MONKEY!
+    <div class="ad-monkey">🐒</div>
+    WIN $500!!!
+    <div class="fake-button">PLAY NOW</div>
+  </div>
+
+  <div class="retro-ad ringtone-ad">
+    <div class="ringtone-notes">♫ ♪ ♫</div>
+    FREE
+    <h2>RINGTONES!</h2>
+    GET THE HOTTEST HITS
+    ON YOUR FLIP PHONE!
+    <div class="ringtone-phone">📱</div>
+  </div>
+
+  <div class="retro-ad limewire-ad">
+    <div class="limewire-logo">🍋</div>
+    <h2>LimeWire PRO</h2>
+    UNLIMITED MUSIC
+    <br/>
+    UNLIMITED DOWNLOADS
+    <div class="ad-progress">
+      <span></span>
+    </div>
+    <div class="fake-button">DOWNLOAD NOW</div>
+  </div>
+
+  <div class="retro-ad piracy-ad">
+    YOU WOULDN'T
+    <h2>DOWNLOAD<br/>A CAR.</h2>
+    <div class="piracy-car">🚗</div>
+    WOULD YOU?
+  </div>
+
+<div class="retro-ad extra-retro-ad extra-ad-0"><div class="ad-small">AOL</div><h2>1000 FREE HOURS</h2>Your gateway to the World Wide Web!<div class="fake-button">PARODY AD</div></div>
+<div class="retro-ad extra-retro-ad extra-ad-1"><div class="ad-small">MSN MESSENGER</div><h2>NUDGE YOUR FRIENDS</h2>BRB... ASL?<div class="fake-button">PARODY AD</div></div>
+<div class="retro-ad extra-retro-ad extra-ad-2"><div class="ad-small">BONZI BUDDY</div><h2>YOUR NEW BEST FRIEND</h2>Definitely not spyware.<div class="fake-button">PARODY AD</div></div>
+<div class="retro-ad extra-retro-ad extra-ad-3"><div class="ad-small">WINDOWS XP</div><h2>UPGRADE TODAY</h2>It is 2006 somewhere.<div class="fake-button">PARODY AD</div></div>
+<div class="retro-ad extra-retro-ad extra-ad-4"><div class="ad-small">DIAL-UP INTERNET</div><h2>56K TURBO</h2>Please do not pick up the phone.<div class="fake-button">PARODY AD</div></div>
+<div class="retro-ad extra-retro-ad extra-ad-5"><div class="ad-small">WEBMASTER SPECIAL</div><h2>FREE WEB HOSTING</h2>Only 47 banners per page!<div class="fake-button">PARODY AD</div></div>
+  <div class="ad-disclaimer">
+    PARODY ADS • EST. 2006
+  </div>
+
+</div>
+
+
+<!-- RIGHT SIDE ANIME OVERLOAD -->
+
+<div class="gremory-sidebar">
+
+  <div class="gremory-heading">
+ ★ ANIME ★<br/>
+ OVERLOAD<br/>
+<br/>
+  </div>
+
+  <!-- I AM ATOMIC -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/aAQN_RlHZ94AAAAd/forcegate1.gif"/>
+  </div>
+
+  <!-- HIGHSCHOOL OF THE DEAD -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/blmW712X2hoAAAAd/hotd-dodge-bullet.gif"/>
+  </div>
+
+  <!-- EXCITED ANIME GIRL -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/xBEsaDcd1xkAAAAd/anime-excited.gif" alt="Anime Girl Dancing"/>
+  </div>
+
+  <!-- Moka Rosario Vampire -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/he2ZhIKmkMwAAAAd/moka-san.gif"/>
+  </div>
+
+  <!-- ASTA -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/MgtgSTlsDJQAAAAd/asta.gif"/>
+  </div>
+
+  <!-- SAO -->
+
+  <div class="gremory-character">
+    <img src="https://media1.tenor.com/m/uIjCmJuOE6MAAAAC/sword-art-online-asuna.gif"/>
+  </div>
+
+  <!-- Space Merc -->
+
+  <div class="gremory-character">
+    <img src="https://img-9gag-fun.9cache.com/photo/aRBxboG_460s.jpg"/>
+  </div>
+
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/xBEsaDcd1xkAAAAd/anime-excited.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/MgtgSTlsDJQAAAAd/asta.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/aAQN_RlHZ94AAAAd/forcegate1.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/uIjCmJuOE6MAAAAC/sword-art-online-asuna.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/he2ZhIKmkMwAAAAd/moka-san.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-character extra-anime"><img src="https://media1.tenor.com/m/blmW712X2hoAAAAd/hotd-dodge-bullet.gif" alt="Anime sidebar animation" loading="lazy"/></div>
+<div class="gremory-heading">
+ ★ ANIME LIFE ★<br/>
+ 100% ESTABLISHED
+</div>
+
+</div>
+
+<style>
+
+/* =================================
+   SIDEBAR POSITIONING
+================================== */
+
+.retro-ads,
+.gremory-sidebar {
+  position: absolute;
+  top: 25px;
+  width: 190px;
+  z-index: 10;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.retro-ads {
+  right: calc(50% + 715px);
+}
+
+.gremory-sidebar {
+  left: calc(50% + 715px);
+}
+
+
+/* =================================
+   GENERAL ADVERTISEMENT STYLING
+================================== */
+
+.retro-ad {
+  position: relative;
+  width: 100%;
+  padding: 12px 5px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 5px;
+  box-shadow: 4px 5px 8px #00000099;
+}
+
+.retro-ad h1,
+.retro-ad h2 {
+  color: inherit !important;
+  text-shadow: none !important;
+  font-family: Impact, Arial, sans-serif !important;
+  margin: 5px 0;
+}
+
+.ad-small {
+  font-size: 9px;
+}
+
+.fake-button {
+  background: #c0c0c0;
+  color: black;
+  border: 3px outset white;
+  padding: 5px;
+  margin: 8px auto 0;
+  font-size: 12px;
+}
+
+
+/* FREE IPOD */
+
+.ipod-ad {
+  background: #ffff00;
+  color: #ff0000;
+  border: 5px solid red;
+  transform: rotate(-5deg);
+  animation: ad-rainbow 4s linear infinite;
+  z-index: 2;
+}
+
+.ipod-big {
+  font-family: Impact, Arial, sans-serif;
+  font-size: 35px;
+  color: #0000ff;
+}
+
+.ipod-icon {
+  font-size: 48px;
+}
+
+.claim-button {
+  background: red;
+  color: white;
+  padding: 8px;
+  margin: 10px 0;
+  font-size: 18px;
+  border: 3px outset white;
+  animation: ad-pulse 1.5s infinite;
+}
+
+
+/* VIRUS WARNING */
+
+.virus-ad {
+  background: #ece9d8;
+  color: black;
+  border: 3px solid #0054e3;
+  padding: 0;
+  margin-top: -18px;
+  margin-left: 12px;
+  transform: rotate(5deg);
+  z-index: 4;
+  animation: ad-shake 5s infinite;
+}
+
+.virus-title {
+  background: linear-gradient(#2989ff, #0041c2);
+  color: white;
+  padding: 5px;
+  font-size: 11px;
+  text-align: left;
+}
+
+.virus-content {
+  padding: 10px;
+}
+
+.virus-content h2 {
+  color: red !important;
+  font-size: 22px;
+}
+
+
+/* DOWNLOAD MORE RAM */
+
+.ram-ad {
+  background: black;
+  color: #39ff14;
+  border: 3px dashed #39ff14;
+  transform: rotate(-4deg);
+  margin-top: -5px;
+  z-index: 3;
+}
+
+.ram-ad h1 {
+  font-size: 29px;
+}
+
+.ram-button {
+  background: #39ff14;
+  color: black;
+  padding: 8px;
+  margin-top: 8px;
+  animation: ad-pulse 2s infinite;
+}
+
+.ad-progress {
+  height: 14px;
+  border: 2px inset #aaa;
+  background: #222;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.ad-progress span {
+  display: block;
+  background: repeating-linear-gradient(
+    90deg,
+    #00ff00 0px,
+    #00ff00 10px,
+    #008800 10px,
+    #008800 13px
+  );
+  height: 100%;
+  animation: ad-loading 5s infinite;
+}
+
+
+/* HOT SINGLES */
+
+.singles-ad {
+  background: linear-gradient(
+    45deg,
+    #ff0080,
+    #6600cc
+  );
+  color: white;
+  border: 4px ridge #ff99cc;
+  transform: rotate(4deg);
+  margin-top: -8px;
+  margin-left: 10px;
+  z-index: 4;
+}
+
+.ad-hearts {
+  font-size: 30px;
+  color: #ffbbee;
+  animation: ad-float 2s infinite;
+}
+
+.singles-button {
+  background: #ffff00;
+  color: #ff0080;
+  padding: 7px;
+  margin-top: 10px;
+}
+
+
+/* PUNCH THE MONKEY */
+
+.monkey-ad {
+  background: #ffcc00;
+  color: #aa0000;
+  border: 4px dashed red;
+  transform: rotate(-3deg);
+  margin-top: -5px;
+}
+
+.ad-monkey {
+  font-size: 55px;
+  animation: monkey-run 1.8s infinite alternate;
+}
+
+
+/* FREE RINGTONES */
+
+.ringtone-ad {
+  background: #330066;
+  color: #ccff00;
+  border: 4px solid #ff00ff;
+  transform: rotate(5deg);
+  margin-top: -8px;
+}
+
+.ringtone-notes {
+  font-size: 35px;
+  animation: ad-float 1.8s infinite;
+}
+
+.ringtone-phone {
+  font-size: 40px;
+}
+
+
+/* LIMEWIRE */
+
+.limewire-ad {
+  background: linear-gradient(white, #bbff88);
+  color: #006600;
+  border: 4px ridge #88bb44;
+  transform: rotate(-4deg);
+  margin-top: -5px;
+}
+
+.limewire-logo {
+  font-size: 45px;
+}
+
+
+/* YOU WOULDN'T DOWNLOAD A CAR */
+
+.piracy-ad {
+  background: black;
+  color: white;
+  border: 3px solid white;
+  font-family: Impact, sans-serif;
+  transform: rotate(3deg);
+  margin-top: -5px;
+  animation: ad-glow 3s infinite;
+}
+
+.piracy-car {
+  font-size: 40px;
+}
+
+.ad-disclaimer {
+  color: #778899;
+  font-size: 9px;
+  text-align: center;
+  font-family: monospace;
+  margin-top: 15px;
+}
+
+</style>
+
+<style>
+footer {
+  position: relative !important;
+  padding-top: 160px !important;
+  overflow: hidden !important;
+}
+
+/* Full-width space banner */
+footer::before {
+  content: "" !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  background-color: #003366;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white 98%, transparent),
+    radial-gradient(2px 2px at 80px 70px, white 98%, transparent),
+    radial-gradient(3px 3px at 150px 20px, white 98%, transparent),
+    radial-gradient(2px 2px at 190px 100px, white 98%, transparent);
+  background-size: 200px 140px;
+  border-top: 3px ridge #6699ff;
+  border-bottom: 3px ridge #6699ff;
+  box-sizing: border-box;
+  animation: none !important;
+  pointer-events: none;
+}
+
+/* Flying Nyan Cat */
+footer::after {
+  content: "" !important;
+  position: absolute;
+  top: 10px;
+  left: -220px;
+  width: 220px;
+  height: 120px;
+  background: url("https://media1.tenor.com/m/Jjzn8XGSE9MAAAAd/nyan-cat-4k.gif") center / contain no-repeat;
+  animation: nyan-flight 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes nyan-flight {
+  from {
+    left: -220px;
+  }
+  to {
+    left: 100%;
+  }
+}
+</style>
+
+<style>
+/* Restore missing advertisement animation definitions */
+@keyframes ad-rainbow { 0%,100% { border-color: red; } 50% { border-color: #00ffff; } }
+@keyframes ad-pulse { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
+@keyframes ad-shake { 0%,90%,100% { transform: rotate(5deg); } 93% { transform: rotate(2deg); } 96% { transform: rotate(8deg); } }
+@keyframes ad-loading { from { width: 0; } to { width: 100%; } }
+@keyframes ad-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes monkey-run { from { transform: translateX(-20px); } to { transform: translateX(20px); } }
+@keyframes ad-glow { 0%,100% { box-shadow: 0 0 4px white; } 50% { box-shadow: 0 0 15px white; } }
+</style>
+<style>
+.gremory-character { width: 175px; max-width: 100%; margin: 0 auto 8px; animation: ad-float 3s ease-in-out infinite; }
+.gremory-character img { display: block; width: 100%; height: auto; }
+.gremory-heading { text-align: center; color: #ff99dd; font-weight: bold; text-shadow: 0 0 8px #ff66cc; }
+@media (max-width: 1649px) { .retro-ads, .gremory-sidebar { display: none; } }
+@media (min-width: 1650px) and (max-width: 1839px) { .retro-ads, .gremory-sidebar { width: calc((100vw - 1430px) / 2); max-width: 190px; } }
+</style>
+
+<style>
+
+/* STARRY LAKE BACKGROUND */
+
+main {
+  background: #080c14 url("https://images.alphacoders.com/699/thumb-1920-699287.jpg") center center / cover no-repeat fixed !important;
+}
+
+main .profile,
+main .profile .col {
+  background: transparent !important;
+}
+
+/* Translucent blue panels */
+
+main .contact,
+main .table-section,
+main .url-info,
+main .profile-info,
+main .friends,
+main .blurbs,
+main .blog-preview,
+main .mood,
+main .internet-explorer,
+main .media-player,
+main .retro-radio {
+  background: rgba(5, 12, 28, 0.30) !important;
+}
+
+main .details-table td,
+main .comments-table td {
+  background: rgba(5, 15, 35, 0.35) !important;
+}
+
+</style>
+
+<style>
+
+/* FRIENDS LIST - BRIGHTER NAMES */
+
+.profile .friends .person p,
+.profile .friends .person a,
+.profile .friends .person a p {
+  color: #bde8ff !important;
+  font-weight: bold !important;
+  text-shadow: 0 0 6px #168fff, 1px 1px 3px #000 !important;
+}
+
+.profile .friends .person a:hover p {
+  color: #ffffff !important;
+  text-shadow: 0 0 10px #55baff !important;
+}
+
+</style>
+
+<style>
+
+/* MATCH DASHBOARD WINDOW SIZES */
+
+.internet-dashboard {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch !important;
+}
+
+.internet-dashboard .internet-explorer,
+.internet-dashboard .media-player {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+
+/* Preserve mobile layout */
+
+@media (max-width: 800px) {
+  .internet-dashboard {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+</style>
+
+<style>
+.dino-banner {
+  height: 105px !important;
+  max-height: 105px !important;
+  overflow: hidden !important;
+}
+
+.dino-banner img {
+  width: 100% !important;
+  height: 105px !important;
+  max-height: 105px !important;
+  object-fit: fill !important;
+}
+</style>
+
+
+<style>
+/* INTERNET EXPLORER: PROGRESSIVE SYSTEM FAILURE */
+.internet-dashboard .internet-explorer {
+  position: relative;
+  overflow: hidden !important;
+  min-height: 0;
+}
+.ie-diagnostics {
+  margin-top: 12px;
+  padding: 8px;
+  border: 1px solid #2878bc;
+  background: rgba(0,10,30,.38);
+  font: 11px/1.45 "Courier New", monospace;
+}
+.ie-diag-title { color: #bde8ff; font-weight: bold; margin-bottom: 5px; }
+.ie-integrity { color: #00ff99; }
+.ie-warning { color: #ffd36a; margin-top: 6px; }
+.ie-reveal-anchor { position: relative; height: 0; }
+.ie-secret-log { position: absolute; top: 14px; left: 0; right: 0; }
+.ie-secret-stage { box-sizing: border-box; height: 152px; padding: 8px; overflow: hidden; border-top: 1px dashed #2878bc; font: 11px/1.35 "Courier New", monospace; }
+.ie-secret-stage p { margin: 7px 0; }
+.ie-secret-title { color: #ffd36a; font-weight: bold; }
+.ie-ram-meter { height: 13px; border: 2px inset #aaa; background: #111; overflow: hidden; }
+.ie-ram-meter span { display: block; width: 69%; height: 100%; background: repeating-linear-gradient(90deg,#00dd66 0 9px,#003b24 9px 12px); animation: connection-blink 2s infinite; }
+.ie-error-window { background: #c0c0c0; color: #000; border: 2px outset #eee; font: 11px/1.4 Tahoma, sans-serif; }
+.ie-error-title { background: #000080; color: #fff; padding: 4px; font-weight: bold; }
+.ie-error-body { padding: 7px; text-align: center; overflow-wrap: anywhere; }
+.ie-fake-ok { display: inline-block; margin-top: 5px; padding: 2px 18px; border: 2px outset #eee; }
+.ie-terminal { color: #00ff99; background: rgba(0,0,0,.7); padding: 7px; }
+.ie-bsod { background: #000080; color: #fff; padding: 7px; text-align: center; font: 11px/1.15 "Courier New", monospace; }
+/* Keep the secret log out of the stacked mobile layout. */
+@media (max-width: 800px) { .ie-secret-log { display: none; } }
+</style>
+
+<style>
+@supports selector(:has(*)) {
+  .ie-secret-stage { visibility: hidden; }
+  .internet-dashboard:has(.wmp-library details[open] ~ details[open]) .ie-stage-one,
+  .internet-dashboard:has(.wmp-library details[open] ~ details[open] ~ details[open]) .ie-stage-two,
+  .internet-dashboard:has(.wmp-library details[open] ~ details[open] ~ details[open] ~ details[open]) .ie-stage-three,
+  .internet-dashboard:has(.wmp-library details[open] ~ details[open] ~ details[open] ~ details[open] ~ details[open]) .ie-stage-four { visibility: visible; }
+}
+</style>
+
+<style>
+
+/* OPAQUE SPACEHEY TOP BANNER */
+
+nav {
+  background: #000080 !important;
+  opacity: 1 !important;
+}
+
+nav .top {
+  background: #000080 !important;
+  opacity: 1 !important;
+  border-bottom: 1px solid #55baff;
+}
+
+nav .links {
+  background: #102c50 !important;
+  opacity: 1 !important;
+}
+
+nav .top a,
+nav .links a {
+  color: #ffffff !important;
+}
+
+</style>
+
+<style>
+
+/* TRANSLUCENT SPACEHEY HEADER */
+
+nav {
+  background: transparent !important;
+}
+
+nav .top {
+  background: rgba(0, 0, 128, 0.35) !important;
+}
+
+nav .links {
+  background: rgba(16, 44, 80, 0.35) !important;
+  border-bottom: 2px solid #55baff;
+}
+
+nav a {
+  color: #ffffff !important;
+}
+
+</style>
+
+<style>
+
+/* FULL PAGE STARRY LAKE BACKGROUND */
+
+body {
+  background: #080c14 url("https://images.alphacoders.com/699/thumb-1920-699287.jpg")
+    center center / cover no-repeat fixed !important;
+}
+
+/* REMOVE SOLID CONTAINER BACKGROUNDS */
+
+.container,
+main,
+nav {
+  background: transparent !important;
+}
+
+/* TRANSLUCENT SPACEHEY HEADER */
+
+nav .top {
+  background: rgba(0, 0, 128, 0.25) !important;
+}
+
+nav .links {
+  background: rgba(16, 44, 80, 0.35) !important;
+  border-bottom: 2px solid #55baff;
+}
+
+nav a {
+  color: #ffffff !important;
+}
+
+</style>
+
+<style>
+/* LimeWire: 69 simulated popups */
+.lw69 {display:inline-block; margin-top:4px;}
+.lw69-trigger {display:inline-block; list-style:none; cursor:pointer; background:#c0c0c0; color:#000!important; border:2px outset #eee; padding:3px 18px; font:12px Tahoma,Arial,sans-serif;}
+.lw69-trigger::-webkit-details-marker {display:none;}
+.lw69-trigger::marker {content:"";}
+.lw69-stop {display:none;}
+.lw69[open] > .lw69-trigger {position:fixed!important; bottom:20px; left:50%; transform:translateX(-50%); z-index:1000002!important; padding:12px 20px; white-space:nowrap; font-weight:bold; box-shadow:4px 4px #0008;}
+.lw69[open] .lw69-start {display:none;}
+.lw69[open] .lw69-stop {display:inline;}
+.lw69-screen {position:fixed!important; inset:0; z-index:1000001!important; background:#0008; color:#000; font:13px Tahoma,Arial,sans-serif; overflow:hidden;}
+.lw69-window {position:absolute; width:260px; max-width:75vw; background:#c0c0c0; color:#000; border:3px outset #eee; box-shadow:5px 5px #0008; text-align:center; box-sizing:border-box; visibility:hidden; opacity:0;}
+.lw69[open] .lw69-window {animation:lw69-appear .07s linear forwards;}
+.lw69-title {background:linear-gradient(90deg,#000080,#1084d0); color:#fff; padding:5px; text-align:left; font-weight:bold; font-size:12px;}
+.lw69-body {padding:10px; line-height:1.4;}
+.lw69-body b {font-size:17px;}
+.lw69-button {background:#c0c0c0; color:#000; border:2px outset #eee; padding:4px; margin-top:6px; font-weight:bold;}
+.lw69-download {left:50%; top:40%; transform:translate(-50%,-50%); width:360px; z-index:0;}
+.lw69-meter {height:20px; background:#fff; border:2px inset #888; margin:10px 0; overflow:hidden;}
+.lw69-meter span {display:block; width:0; height:100%; background:repeating-linear-gradient(90deg,#000080 0 12px,#fff 12px 15px);}
+.lw69[open] .lw69-meter span {animation:lw69-progress 2s linear forwards;}
+.lw69-done {opacity:0; color:#008000; font-weight:bold;}
+.lw69[open] .lw69-done {animation:lw69-appear .01s 2s forwards;}
+.lw69[open] .lw69-wait {animation:lw69-hide .01s 2s forwards;}
+.lw69-theme0 b {color:red;}
+.lw69-theme1 {background:#ff0; color:#d00;}
+.lw69-theme2 {background:#a00076; color:#fff;}
+.lw69-theme3 {background:#111; color:#39ff14;}
+.lw69-theme5 {background:#330066; color:#ff0;}
+.lw69-theme7 {background:#dfc8ff; color:#420078;}
+.lw69-final {left:50%; top:50%; transform:translate(-50%,-50%); width:380px; z-index:69; animation-delay:7s!important;}
+.lw69-final .lw69-title {background:#900;}
+.lw69-final b {color:#c00;}
+.lw69-skull {font-size:48px;}
+@keyframes lw69-appear {to {visibility:visible; opacity:1;}}
+@keyframes lw69-progress {to {width:100%;}}
+@keyframes lw69-hide {to {opacity:0;}}
+@media (prefers-reduced-motion:reduce) {.lw69[open] .lw69-window,.lw69[open] .lw69-meter span,.lw69[open] .lw69-done,.lw69[open] .lw69-wait {animation-delay:0s!important; animation-duration:.01s!important;}}
+.lw69-p1 { left:75.9%; top:17.6%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:2.150s !important; z-index:1; }
+.lw69-p2 { left:29.7%; top:20.2%; transform:translate(-50%,-50%) rotate(9deg); animation-delay:2.218s !important; z-index:2; }
+.lw69-p3 { left:45.8%; top:41.7%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:2.286s !important; z-index:3; }
+.lw69-p4 { left:52.1%; top:53.4%; transform:translate(-50%,-50%) rotate(3deg); animation-delay:2.354s !important; z-index:4; }
+.lw69-p5 { left:65.4%; top:51.4%; transform:translate(-50%,-50%) rotate(6deg); animation-delay:2.422s !important; z-index:5; }
+.lw69-p6 { left:43.7%; top:61.1%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:2.490s !important; z-index:6; }
+.lw69-p7 { left:54.2%; top:26.7%; transform:translate(-50%,-50%) rotate(3deg); animation-delay:2.558s !important; z-index:7; }
+.lw69-p8 { left:50.0%; top:20.2%; transform:translate(-50%,-50%) rotate(3deg); animation-delay:2.626s !important; z-index:8; }
+.lw69-p9 { left:40.2%; top:26.7%; transform:translate(-50%,-50%) rotate(-4deg); animation-delay:2.694s !important; z-index:9; }
+.lw69-p10 { left:27.6%; top:40.4%; transform:translate(-50%,-50%) rotate(-4deg); animation-delay:2.762s !important; z-index:10; }
+.lw69-p11 { left:76.6%; top:69.6%; transform:translate(-50%,-50%) rotate(6deg); animation-delay:2.830s !important; z-index:11; }
+.lw69-p12 { left:33.2%; top:23.5%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:2.898s !important; z-index:12; }
+.lw69-p13 { left:49.3%; top:66.3%; transform:translate(-50%,-50%) rotate(-8deg); animation-delay:2.966s !important; z-index:13; }
+.lw69-p14 { left:38.1%; top:74.8%; transform:translate(-50%,-50%) rotate(9deg); animation-delay:3.034s !important; z-index:14; }
+.lw69-p15 { left:47.9%; top:18.2%; transform:translate(-50%,-50%) rotate(-8deg); animation-delay:3.102s !important; z-index:15; }
+.lw69-p16 { left:23.4%; top:32.5%; transform:translate(-50%,-50%) rotate(-10deg); animation-delay:3.170s !important; z-index:16; }
+.lw69-p17 { left:27.6%; top:35.2%; transform:translate(-50%,-50%) rotate(-3deg); animation-delay:3.238s !important; z-index:17; }
+.lw69-p18 { left:39.5%; top:27.4%; transform:translate(-50%,-50%) rotate(5deg); animation-delay:3.306s !important; z-index:18; }
+.lw69-p19 { left:71.0%; top:21.5%; transform:translate(-50%,-50%) rotate(0deg); animation-delay:3.374s !important; z-index:19; }
+.lw69-p20 { left:71.7%; top:36.5%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:3.442s !important; z-index:20; }
+.lw69-p21 { left:61.2%; top:49.5%; transform:translate(-50%,-50%) rotate(-9deg); animation-delay:3.510s !important; z-index:21; }
+.lw69-p22 { left:37.4%; top:21.5%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:3.578s !important; z-index:22; }
+.lw69-p23 { left:42.3%; top:47.5%; transform:translate(-50%,-50%) rotate(10deg); animation-delay:3.646s !important; z-index:23; }
+.lw69-p24 { left:38.8%; top:27.4%; transform:translate(-50%,-50%) rotate(5deg); animation-delay:3.714s !important; z-index:24; }
+.lw69-p25 { left:71.0%; top:68.3%; transform:translate(-50%,-50%) rotate(10deg); animation-delay:3.782s !important; z-index:25; }
+.lw69-p26 { left:57.0%; top:30.6%; transform:translate(-50%,-50%) rotate(-2deg); animation-delay:3.850s !important; z-index:26; }
+.lw69-p27 { left:62.6%; top:30.0%; transform:translate(-50%,-50%) rotate(10deg); animation-delay:3.918s !important; z-index:27; }
+.lw69-p28 { left:50.7%; top:32.5%; transform:translate(-50%,-50%) rotate(10deg); animation-delay:3.986s !important; z-index:28; }
+.lw69-p29 { left:38.8%; top:48.8%; transform:translate(-50%,-50%) rotate(5deg); animation-delay:4.054s !important; z-index:29; }
+.lw69-p30 { left:83.6%; top:49.5%; transform:translate(-50%,-50%) rotate(-2deg); animation-delay:4.122s !important; z-index:30; }
+.lw69-p31 { left:74.5%; top:61.8%; transform:translate(-50%,-50%) rotate(-8deg); animation-delay:4.190s !important; z-index:31; }
+.lw69-p32 { left:62.6%; top:44.2%; transform:translate(-50%,-50%) rotate(6deg); animation-delay:4.258s !important; z-index:32; }
+.lw69-p33 { left:66.1%; top:46.2%; transform:translate(-50%,-50%) rotate(-9deg); animation-delay:4.326s !important; z-index:33; }
+.lw69-p34 { left:22.0%; top:51.4%; transform:translate(-50%,-50%) rotate(3deg); animation-delay:4.394s !important; z-index:34; }
+.lw69-p35 { left:26.2%; top:24.8%; transform:translate(-50%,-50%) rotate(1deg); animation-delay:4.462s !important; z-index:35; }
+.lw69-p36 { left:59.1%; top:31.9%; transform:translate(-50%,-50%) rotate(-10deg); animation-delay:4.530s !important; z-index:36; }
+.lw69-p37 { left:82.9%; top:47.5%; transform:translate(-50%,-50%) rotate(2deg); animation-delay:4.598s !important; z-index:37; }
+.lw69-p38 { left:77.3%; top:35.2%; transform:translate(-50%,-50%) rotate(9deg); animation-delay:4.666s !important; z-index:38; }
+.lw69-p39 { left:38.1%; top:51.4%; transform:translate(-50%,-50%) rotate(-6deg); animation-delay:4.734s !important; z-index:39; }
+.lw69-p40 { left:19.9%; top:38.4%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:4.802s !important; z-index:40; }
+.lw69-p41 { left:64.0%; top:56.6%; transform:translate(-50%,-50%) rotate(-9deg); animation-delay:4.870s !important; z-index:41; }
+.lw69-p42 { left:59.1%; top:52.1%; transform:translate(-50%,-50%) rotate(8deg); animation-delay:4.938s !important; z-index:42; }
+.lw69-p43 { left:32.5%; top:65.1%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:5.006s !important; z-index:43; }
+.lw69-p44 { left:45.1%; top:21.5%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:5.074s !important; z-index:44; }
+.lw69-p45 { left:50.0%; top:77.4%; transform:translate(-50%,-50%) rotate(-5deg); animation-delay:5.142s !important; z-index:45; }
+.lw69-p46 { left:82.2%; top:61.1%; transform:translate(-50%,-50%) rotate(-8deg); animation-delay:5.210s !important; z-index:46; }
+.lw69-p47 { left:75.9%; top:20.9%; transform:translate(-50%,-50%) rotate(4deg); animation-delay:5.278s !important; z-index:47; }
+.lw69-p48 { left:82.2%; top:26.1%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:5.346s !important; z-index:48; }
+.lw69-p49 { left:58.4%; top:63.1%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:5.414s !important; z-index:49; }
+.lw69-p50 { left:78.0%; top:43.0%; transform:translate(-50%,-50%) rotate(-7deg); animation-delay:5.482s !important; z-index:50; }
+.lw69-p51 { left:48.6%; top:46.9%; transform:translate(-50%,-50%) rotate(6deg); animation-delay:5.550s !important; z-index:51; }
+.lw69-p52 { left:37.4%; top:66.3%; transform:translate(-50%,-50%) rotate(5deg); animation-delay:5.618s !important; z-index:52; }
+.lw69-p53 { left:36.0%; top:18.9%; transform:translate(-50%,-50%) rotate(-5deg); animation-delay:5.686s !important; z-index:53; }
+.lw69-p54 { left:22.7%; top:38.4%; transform:translate(-50%,-50%) rotate(-10deg); animation-delay:5.754s !important; z-index:54; }
+.lw69-p55 { left:77.3%; top:20.9%; transform:translate(-50%,-50%) rotate(10deg); animation-delay:5.822s !important; z-index:55; }
+.lw69-p56 { left:74.5%; top:26.1%; transform:translate(-50%,-50%) rotate(-2deg); animation-delay:5.890s !important; z-index:56; }
+.lw69-p57 { left:31.8%; top:24.1%; transform:translate(-50%,-50%) rotate(-1deg); animation-delay:5.958s !important; z-index:57; }
+.lw69-p58 { left:82.9%; top:31.9%; transform:translate(-50%,-50%) rotate(1deg); animation-delay:6.026s !important; z-index:58; }
+.lw69-p59 { left:66.1%; top:63.8%; transform:translate(-50%,-50%) rotate(-10deg); animation-delay:6.094s !important; z-index:59; }
+.lw69-p60 { left:58.4%; top:23.5%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:6.162s !important; z-index:60; }
+.lw69-p61 { left:42.3%; top:62.5%; transform:translate(-50%,-50%) rotate(1deg); animation-delay:6.230s !important; z-index:61; }
+.lw69-p62 { left:15.7%; top:24.8%; transform:translate(-50%,-50%) rotate(7deg); animation-delay:6.298s !important; z-index:62; }
+.lw69-p63 { left:50.7%; top:39.0%; transform:translate(-50%,-50%) rotate(8deg); animation-delay:6.366s !important; z-index:63; }
+.lw69-p64 { left:64.0%; top:40.4%; transform:translate(-50%,-50%) rotate(2deg); animation-delay:6.434s !important; z-index:64; }
+.lw69-p65 { left:80.8%; top:36.5%; transform:translate(-50%,-50%) rotate(5deg); animation-delay:6.502s !important; z-index:65; }
+.lw69-p66 { left:50.0%; top:69.6%; transform:translate(-50%,-50%) rotate(-10deg); animation-delay:6.570s !important; z-index:66; }
+.lw69-p67 { left:61.9%; top:56.0%; transform:translate(-50%,-50%) rotate(8deg); animation-delay:6.638s !important; z-index:67; }
+.lw69-p68 { left:29.0%; top:18.2%; transform:translate(-50%,-50%) rotate(-6deg); animation-delay:6.706s !important; z-index:68; }
+</style>
+<style>
+.lw69[open] > .lw69-trigger, .lw69[open] > .lw69-screen { visibility: visible !important; }
+.lw69-screen { pointer-events: none; }
+.lw69[open] > .lw69-trigger { pointer-events: auto; }
+</style>
+
+<style>
+
+/* ENDLESS LIMEWIRE POPUP APOCALYPSE */
+
+.lw69[open] .lw69-window:not(.lw69-download):not(.lw69-final) {
+  animation: lw69-endless 4.65s linear infinite;
+}
+
+@keyframes lw69-endless {
+  0% {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  78% {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  79%, 100% {
+    visibility: hidden;
+    opacity: 0;
+  }
+}
+
+/* KEEP SECURITY CENTER ABOVE THE CHAOS */
+
+.lw69-final {
+  z-index: 999 !important;
+}
+
+/* RESPECT REDUCED MOTION SETTINGS */
+
+@media (prefers-reduced-motion: reduce) {
+  .lw69[open] .lw69-window:not(.lw69-download):not(.lw69-final) {
+    animation: lw69-appear .01s forwards !important;
+  }
+}
+
+</style>
+
+<style>
+
+/* ICY BLUE ONLINE STATUS */
+
+p.online {
+  color: #bde8ff !important;
+  font-weight: bold !important;
+  font-size: 13px !important;
+  letter-spacing: 2px !important;
+  text-shadow:
+    0 0 5px #55baff,
+    0 0 10px #2878bc,
+    1px 1px 3px #000 !important;
+}
+
+/* ICY BLUE ONLINE PERSON */
+
+p.online img {
+  filter: brightness(0) saturate(100%)
+          invert(86%) sepia(30%)
+          saturate(1000%) hue-rotate(170deg)
+          drop-shadow(0 0 4px #55baff) !important;
+}
+
+</style>
+<style>
+/* THE BIG Z — layout polish */
+/* Native profile information: anchored to the confirmed online element. */
+main p.online::after {
+  content: "MIDWEST / 30s / TAKEN\A\A Music • Gaming • Outdoors\A Made in the 90s\A Powered by Monster";
+  display:block; white-space:pre-line; margin-top:12px;
+  font: bold 12px/1.65 Verdana,Arial,sans-serif;
+  letter-spacing:0; color:#dcecff; text-shadow:1px 1px 3px #000;
+}
+/* Fill the native left column without moving the custom applications. */
+main .profile .col.left::after {
+  content: "▣ THE BIG Z — OFFLINE & ONLINE\A\A GAMING\A PS5 / PS5 Pro • Competitive & casual\A\A OUTSIDE THE INTERNET\A Bowling • Golf • Hunting • Backroads\A\A ANIME CORNER\A Black Clover • Sword Art Online • Rosario + Vampire\A\A INTERNET RELICS\A [ 56K MODEM ]  [ HTML POWERED ]\A [ IE 6.0 ]  [ UNDER CONSTRUCTION ]\A\A VISITOR COUNTER (PARODY)\A 0 0 0 0 6 9\A\A ★ KEEP THE OLD INTERNET ALIVE ★";
+  display:block; white-space:pre-line; box-sizing:border-box;
+  margin:10px 0; padding:14px; border:1px solid #2878bc;
+  background:linear-gradient(180deg,rgba(0,0,128,.65),rgba(5,12,28,.42) 55px);
+  color:#dcecff; font:12px/1.8 Verdana,Arial,sans-serif;
+  text-shadow:1px 1px 2px #000;
+}
+main .profile .contact, main .profile .table-section,
+main .profile .url-info, main .profile .friends, main .profile .blurbs { margin-bottom:10px !important; }
+main .profile .friends .person { vertical-align:top; }
+main .profile .friends .person p { min-height:3.6em; line-height:1.2; overflow-wrap:anywhere; margin:4px 0; }
+main .profile .friends .person img:not(.icon) { width:100%; max-width:96px; aspect-ratio:1; object-fit:cover; box-sizing:border-box; border:1px solid #2878bc; }
+main .profile .friends .person:hover img:not(.icon) { box-shadow:0 0 8px #55baff; }
+/* Exterior rails: anchor to main, grow with playlist expansion. */
+main { position:relative; }
+.retro-ads,.gremory-sidebar { top:25px; bottom:15px; display:flex; flex-direction:column; justify-content:space-between; gap:8px; }
+.retro-ads > *, .gremory-sidebar > * { flex-shrink:0; }
+.retro-ads .retro-ad { margin:0; }
+.gremory-sidebar .gremory-character { margin:0 auto; }
+.extra-retro-ad,.extra-anime { display:none; }
+main:has(.wmp-library details[open] ~ details[open] ~ details[open]) .extra-retro-ad,
+main:has(.wmp-library details[open] ~ details[open] ~ details[open]) .extra-anime { display:block; }
+.extra-retro-ad { background:#ece9d8; color:#000080; border:3px outset #ddd; }
+.extra-ad-0,.extra-ad-4 { background:#000080; color:#fff; }
+.extra-ad-1,.extra-ad-3 { background:linear-gradient(#d6efff,#80bfff); }
+.extra-ad-2,.extra-ad-5 { background:#ffed99; color:#600080; }
+@media(max-width:1649px) { .retro-ads,.gremory-sidebar { display:none !important; } }
+@media(max-width:600px) { main p.online::after { font-size:10px; } }
+@media(prefers-reduced-motion:reduce) { .retro-ads *, .gremory-sidebar * { animation:none !important; } }
+</style>
